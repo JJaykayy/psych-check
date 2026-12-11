@@ -1,0 +1,32 @@
+{
+ "title": "Conversation check",
+ "task": "How many of these are you?",
+ "topic": "conversation",
+ "items": [
+  {
+   "you": "You avoid talking to strangers on the train.",
+   "found": "Commuters told to chat to a stranger had a better ride than those told to sit alone. Most predicted the opposite.",
+   "src": "Epley & Schroeder, JEP: General (2014)"
+  },
+  {
+   "you": "You've been stuck in a chat you wanted to end.",
+   "found": "In 932 conversations, only 2% ended when both people wanted them to.",
+   "src": "Mastroianni et al., PNAS (2021)"
+  },
+  {
+   "you": "You text because calling feels awkward.",
+   "found": "200 people reconnected with an old friend. Callers felt closer than emailers, and no more awkward.",
+   "src": "Kumar & Epley, JEP: General (2021)"
+  },
+  {
+   "you": "You stick to small talk with new people.",
+   "found": "In 12 experiments with 1,800+ people, deep talks with strangers felt less awkward and more enjoyable than expected.",
+   "src": "Kardas, Kumar & Epley, JPSP (2022)"
+  }
+ ],
+ "send": "the friend who never picks up the phone",
+ "next": "Psych Check #10, procrastination",
+ "sources": "Epley & Schroeder, JEP: General (2014) · Mastroianni et al., PNAS (2021) · Kumar & Epley, JEP: General (2021) · Kardas, Kumar & Epley, JPSP (2022)",
+ "num": 9,
+ "caption": "How many of these are you? Comment your score 👇 #psychology #psychologyfacts #conversation"
+}

@@ -1,0 +1,32 @@
+{
+ "title": "Overthinker check",
+ "task": "How many of these are you?",
+ "topic": "overthinking",
+ "items": [
+  {
+   "you": "You think everyone noticed your outfit.",
+   "found": "Students in an embarrassing T-shirt guessed 46% of the room noticed it. Only 23% did.",
+   "src": "Gilovich, Medvec & Savitsky, JPSP (2000)"
+  },
+  {
+   "you": "You replay embarrassing moments for days.",
+   "found": "Across 4 studies, people expected to be judged far more harshly for a blunder than they really were.",
+   "src": "Savitsky, Epley & Gilovich, JPSP (2001)"
+  },
+  {
+   "you": "You think people can see you're nervous.",
+   "found": "Speakers thought their nerves were obvious. Their audiences noticed far less than they believed.",
+   "src": "Savitsky & Gilovich, JESP (2003)"
+  },
+  {
+   "you": "You think you drive better than most people.",
+   "found": "93% of US students in one study rated themselves above the middle. A 2021 replication of 1,203 people agreed.",
+   "src": "Svenson, Acta Psychologica (1981)"
+  }
+ ],
+ "send": "the friend who overthinks everything",
+ "next": "Psych Check #9, conversations",
+ "sources": "Gilovich, Medvec & Savitsky, JPSP (2000) · Savitsky, Epley & Gilovich, JPSP (2001) · Savitsky & Gilovich, JESP (2003) · Svenson, Acta Psychologica (1981); replication Metapsychology (2021)",
+ "num": 8,
+ "caption": "How many of these are you? Comment your score 👇 #psychology #psychologyfacts #overthinking"
+}

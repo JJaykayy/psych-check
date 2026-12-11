@@ -3,13 +3,12 @@
 Usage:  python3 psychcheck.py post.json out_dir [--jpg] [--tall]
 Makes slide_01 (cover), slide_02..slide_05 (items), slide_06 (score) at 1080x1920.
 --jpg also writes JPEG copies (TikTok's posting API wants JPEG/WebP, not PNG).
---tall makes 886x1920 slides (19.5:9, the shape of a modern phone screen). Posts made
-through the TikTok API show the whole image without cropping, so a 1080x1920 slide gets
-bars above and below on most phones; a 19.5:9 slide fills the screen.
+--tall makes 886x1920 slides. Tested 11 Dec 2026: it cropped worse, so keep the default.
+(The "boxed" look on API posts was caused by a long caption, not the image size.)
 
 post.json:
 {"num": 8, "title": "...", "task": "How many ...?",
- "items": [{"you": "...", "found": "..."}, ...4 items],
+ "items": [{"you": "...", "found": "...", "src": "Author, Journal (Year)"}, ...4 items],
  "send": "the friend who ...", "next": "Psych Check #9, ..."}
 
 Fonts: Lora-Variable.ttf and Poppins-{Medium,Bold}.ttf. Looked for in ./fonts first,
@@ -166,12 +165,19 @@ def _g(el, gap):
     return (el[0], el[1], gap)
 
 
+def _fit_title(d, text, size=132):
+    """Shrink the cover title until its longest word fits the text width."""
+    while size > 80 and max(d.textlength(w, font=serif(size)) for w in text.split()) > X1 - X0:
+        size -= 4
+    return serif(size)
+
+
 def cover(p, out):
     img = paper(); d = ImageDraw.Draw(img)
     n = len(p["items"])
     layout(d, [
         _g(TAG(d, f"Psych Check #{p['num']}"), 34),
-        _g(T(d, p["title"], serif(132), INK, 1.1), 56),
+        _g(T(d, p["title"], _fit_title(d, p["title"]), INK, 1.1), 56),
         _g(T(d, p["task"], sans(58), BODY, 1.3), 48),
         _g(BOXES(d, n), 110),
         _g(ARROWTEXT(d, "Swipe and count"), 0),
@@ -182,17 +188,20 @@ def cover(p, out):
 def item(p, i, it, out):
     img = paper(); d = ImageDraw.Draw(img)
     n = len(p["items"])
+    src = it.get("src")
+    cb = 104 if src else 124  # smaller box + higher start keeps the source line above TikTok's caption area
     stmt = serif(104)
     if len(wrap(d, it["you"], stmt, X1 - X0)) > 3:
         stmt = serif(92)
     layout(d, [
         _g(TAG(d, f"{i} of {n}", 36, MUTED), 40),
-        (124, lambda y: checkbox(d, X0, y, 124, stroke=9), 56),
-        _g(T(d, it["you"], stmt, INK, 1.12), 64),
+        (cb, lambda y: checkbox(d, X0, y, cb, stroke=9), 44 if src else 56),
+        _g(T(d, it["you"], stmt, INK, 1.12), 56 if src else 64),
         _g(RULE(d), 44),
         _g(TAG(d, "What the research found", 34), 22),
-        _g(T(d, it["found"], sans(50), BODY, 1.42), 0),
-    ], top=300, bottom=300)
+        _g(T(d, it["found"], sans(50), BODY, 1.42), 22 if src else 0),
+    ] + ([_g(T(d, "Source: " + src, sans(32), MUTED, 1.35), 0)] if src else []),
+        top=250 if src else 300, bottom=0)
     path = os.path.join(out, f"slide_{i + 1:02d}.png"); img.save(path); return path
 
 

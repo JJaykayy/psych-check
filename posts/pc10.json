@@ -1,0 +1,32 @@
+{
+ "title": "Procrastination check",
+ "task": "How many of these are you?",
+ "topic": "procrastination",
+ "items": [
+  {
+   "you": "You put off things you know you need to do.",
+   "found": "A major review estimates 80–95% of college students procrastinate.",
+   "src": "Steel, Psychological Bulletin (2007)"
+  },
+  {
+   "you": "Things always take longer than you planned.",
+   "found": "37 students guessed their thesis would take 34 days. It took 56. Only about 30% finished on time.",
+   "src": "Buehler, Griffin & Ross, JPSP (1994)"
+  },
+  {
+   "you": "You leave it for \"future you\" to deal with.",
+   "found": "Brain scans: people whose future self looked more like a stranger were less willing to wait for a bigger reward.",
+   "src": "Ersner-Hershfield et al., SCAN (2009)"
+  },
+  {
+   "you": "You beat yourself up after putting things off.",
+   "found": "119 students: those who forgave themselves for delaying study before one exam procrastinated less before the next.",
+   "src": "Wohl, Pychyl & Bennett, PAID (2010)"
+  }
+ ],
+ "send": "the friend who's always \"starting Monday\"",
+ "next": "Psych Check #11, gift check",
+ "sources": "Steel, Psychological Bulletin (2007) · Buehler, Griffin & Ross, JPSP (1994) · Ersner-Hershfield et al., SCAN (2009) · Wohl, Pychyl & Bennett, Personality & Individual Differences (2010)",
+ "num": 10,
+ "caption": "How many of these are you? Comment your score 👇 #psychology #psychologyfacts #procrastination"
+}

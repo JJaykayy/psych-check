@@ -1,0 +1,32 @@
+{
+ "title": "Happiness check",
+ "task": "How many of these are you?",
+ "topic": "happiness",
+ "items": [
+  {
+   "you": "You think money stops helping after a point.",
+   "found": "33,391 people: day-to-day happiness kept rising with income, well past $75,000 a year.",
+   "src": "Killingsworth, PNAS (2021)"
+  },
+  {
+   "you": "You'd rather buy things than experiences.",
+   "found": "1,279 adults: 57% said an experience made them happier, 34% said a thing.",
+   "src": "Van Boven & Gilovich, JPSP (2003)"
+  },
+  {
+   "you": "You spend under 2 hours a week in nature.",
+   "found": "19,806 people: those with 2+ hours a week in nature were more likely to report good health and wellbeing.",
+   "src": "White et al., Scientific Reports (2019)"
+  },
+  {
+   "you": "You spend spare money on yourself, not others.",
+   "found": "People given $5 or $20 to spend on someone else were happier by evening than those who spent it on themselves.",
+   "src": "Dunn, Aknin & Norton, Science (2008)"
+  }
+ ],
+ "send": "someone who needs this today",
+ "next": "Psych Check #14, habits",
+ "sources": "Killingsworth, PNAS (2021) · Van Boven & Gilovich, JPSP (2003) · White et al., Scientific Reports (2019) · Dunn, Aknin & Norton, Science (2008); replication PLOS ONE (2022)",
+ "num": 13,
+ "caption": "How many of these are you? Comment your score 👇 #psychology #psychologyfacts #happiness"
+}

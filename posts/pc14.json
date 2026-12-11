@@ -1,0 +1,32 @@
+{
+ "title": "Habit check",
+ "task": "How many of these are you?",
+ "topic": "habits",
+ "items": [
+  {
+   "you": "You think a habit takes 21 days.",
+   "found": "96 people built a new daily habit. It took a median of 66 days, from 18 to an estimated 254.",
+   "src": "Lally et al., EJSP (2010)"
+  },
+  {
+   "you": "You do most things on autopilot.",
+   "found": "In daily diaries, about 43% of actions were done almost every day, in the same place, mind elsewhere.",
+   "src": "Wood, Quinn & Kashy, JPSP (2002)"
+  },
+  {
+   "you": "You missed one day and gave up.",
+   "found": "Missing a single day didn't noticeably slow down forming the habit. Missing often did.",
+   "src": "Lally et al., EJSP (2010)"
+  },
+  {
+   "you": "You start fresh on a Monday or the 1st.",
+   "found": "Students hit the gym more at the start of a new week, month or semester.",
+   "src": "Dai, Milkman & Riis, Mgmt Science (2014)"
+  }
+ ],
+ "send": "the friend with big New Year plans",
+ "next": "Psych Check #15",
+ "sources": "Lally et al., EJSP (2010) · Wood, Quinn & Kashy, JPSP (2002) · Dai, Milkman & Riis, Management Science (2014)",
+ "num": 14,
+ "caption": "How many of these are you? Comment your score 👇 #psychology #psychologyfacts #habits"
+}

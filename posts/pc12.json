@@ -1,0 +1,32 @@
+{
+ "title": "First impressions check",
+ "task": "How many are true for you?",
+ "topic": "firstimpressions",
+ "items": [
+  {
+   "you": "You judge people the second you see them.",
+   "found": "A tenth of a second looking at a face gave almost the same trust ratings as unlimited time.",
+   "src": "Willis & Todorov, Psych Science (2006)"
+  },
+  {
+   "you": "You can tell a good teacher in minutes.",
+   "found": "Strangers watched 30 seconds of silent video. Their ratings predicted students' end-of-term reviews.",
+   "src": "Ambady & Rosenthal, JPSP (1993)"
+  },
+  {
+   "you": "You judge people by their bedroom.",
+   "found": "Strangers who only saw someone's room could tell how open-minded and organised they were.",
+   "src": "Gosling et al., JPSP (2002)"
+  },
+  {
+   "you": "You think everyone fakes their profile.",
+   "found": "236 profiles: strangers' ratings matched owners' real personality, not the person they wished to be.",
+   "src": "Back et al., Psych Science (2010)"
+  }
+ ],
+ "send": "the friend who judges everyone instantly",
+ "next": "Psych Check #13, happiness",
+ "sources": "Willis & Todorov, Psych Science (2006) · Ambady & Rosenthal, JPSP (1993) · Gosling, Ko, Mannarelli & Morris, JPSP (2002) · Back et al., Psych Science (2010)",
+ "num": 12,
+ "caption": "How many are true for you? Comment your score 👇 #psychology #psychologyfacts #firstimpressions"
+}

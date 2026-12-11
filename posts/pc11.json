@@ -1,0 +1,32 @@
+{
+ "title": "Gift check",
+ "task": "How many do you do?",
+ "topic": "gifts",
+ "items": [
+  {
+   "you": "You spend more to make it special.",
+   "found": "Givers expect pricier gifts to be appreciated more. The people receiving them don't feel that way.",
+   "src": "Flynn & Adams, JESP (2009)"
+  },
+  {
+   "you": "You'd pick a fun gift over a useful one.",
+   "found": "Givers lean towards what's exciting. Receivers care more about what's easy to actually use.",
+   "src": "Baskin et al., JCR (2014)"
+  },
+  {
+   "you": "You'd rather give a thing than an experience.",
+   "found": "Experience gifts made people feel closer to the giver than physical gifts did.",
+   "src": "Chan & Mogilner, JCR (2017)"
+  },
+  {
+   "you": "You wrap every gift perfectly.",
+   "found": "Friends liked sloppily wrapped gifts more. Neat wrapping raised expectations the gift had to beat.",
+   "src": "Rixom, Mas & Rixom, JCP (2019)"
+  }
+ ],
+ "send": "the person you're buying for",
+ "next": "Psych Check #12, first impressions",
+ "sources": "Flynn & Adams, JESP (2009) · Baskin, Wakslak, Trope & Novemsky, JCR (2014) · Chan & Mogilner, JCR (2017) · Rixom, Mas & Rixom, JCP (2019)",
+ "num": 11,
+ "caption": "How many do you do? Comment your score 👇 #psychology #psychologyfacts #gifts"
+}
