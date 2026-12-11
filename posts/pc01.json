@@ -1,0 +1,11 @@
+{"num": 1,
+ "title": "Your brain after a breakup",
+ "task": "How many happened to you?",
+ "items": [
+  {"you": "Their photo physically hurt to look at.", "found": "Brain scans of 40 people who'd just been dumped: their ex's photo lit up the same two regions as painful heat."},
+  {"you": "You kept checking their profile.", "found": "In a study of 464 people, those who kept checking an ex's Facebook reported more distress and more longing."},
+  {"you": "You'd rate the pain 7 out of 10 or higher.", "found": "5,705 people in 96 countries rated their worst breakup. Women averaged 6.84 out of 10, men 6.58."},
+  {"you": "You were sure you'd never get over it.", "found": "People tracked through a breakup felt far less upset than they had predicted two weeks earlier."}
+ ],
+ "send": "the friend who'd score 4/4",
+ "next": "Psych Check #2, myths about men and women"}
