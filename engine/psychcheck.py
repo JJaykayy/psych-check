@@ -1,8 +1,11 @@
 """Psych Check slide generator (rebuilt 11 Dec 2026).
 
-Usage:  python3 psychcheck.py post.json out_dir [--jpg]
+Usage:  python3 psychcheck.py post.json out_dir [--jpg] [--tall]
 Makes slide_01 (cover), slide_02..slide_05 (items), slide_06 (score) at 1080x1920.
 --jpg also writes JPEG copies (TikTok's posting API wants JPEG/WebP, not PNG).
+--tall makes 886x1920 slides (19.5:9, the shape of a modern phone screen). Posts made
+through the TikTok API show the whole image without cropping, so a 1080x1920 slide gets
+bars above and below on most phones; a 19.5:9 slide fills the screen.
 
 post.json:
 {"num": 8, "title": "...", "task": "How many ...?",
@@ -78,7 +81,16 @@ def wrap(d, text, font, maxw):
     return _greedy(d, words, font, hi)
 
 
-def block(d, y, text, font, fill, lh=1.2, maxw=X1 - X0):
+def set_canvas(tall=False):
+    global W, X0, X1
+    if tall:
+        W, X0, X1 = 886, 72, 820
+    else:
+        W, X0, X1 = 1080, 100, 940
+
+
+def block(d, y, text, font, fill, lh=1.2, maxw=None):
+    maxw = maxw or (X1 - X0)
     lines = wrap(d, text, font, maxw)
     asc = font.getbbox("Hg")[3]
     for ln in lines:
@@ -87,7 +99,8 @@ def block(d, y, text, font, fill, lh=1.2, maxw=X1 - X0):
     return y
 
 
-def lines_h(d, text, font, lh, maxw=X1 - X0):
+def lines_h(d, text, font, lh, maxw=None):
+    maxw = maxw or (X1 - X0)
     return len(wrap(d, text, font, maxw)) * int(font.getbbox("Hg")[3] * lh)
 
 
@@ -212,4 +225,5 @@ def build(p, out, jpg=False):
 
 if __name__ == "__main__":
     post = json.load(open(sys.argv[1]))
+    set_canvas(tall="--tall" in sys.argv)
     print("\n".join(build(post, sys.argv[2], jpg="--jpg" in sys.argv)))
