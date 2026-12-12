@@ -1,0 +1,31 @@
+{
+ "num": 23,
+ "title": "Famous experiments check",
+ "task": "How many did you believe?",
+ "send": "the friend who still quotes these",
+ "next": "Psych Check #24, New Year check",
+ "sources": "Le Texier, American Psychologist (2019) · Watts, Duncan & Quan, Psych Science (2018) · Manning, Levine & Collins, American Psychologist (2007) · Advertising Age interview (1962), via Rogers, Public Relations Quarterly (1992)",
+ "items": [
+  {
+   "you": "The Stanford Prison Experiment proved people turn cruel.",
+   "found": "Archive records show the \"guards\" were handed rules and coached to be tough.",
+   "src": "Le Texier, American Psychologist (2019)"
+  },
+  {
+   "you": "The marshmallow test predicts success.",
+   "found": "918 children: the link was half as strong as claimed, then shrank by two-thirds once background was counted.",
+   "src": "Watts et al., Psych Science (2018)"
+  },
+  {
+   "you": "38 neighbours ignored Kitty Genovese's murder.",
+   "found": "No evidence of 38 witnesses. Few actually saw the attack, and some did try to call police.",
+   "src": "Manning et al., Am Psychologist (2007)"
+  },
+  {
+   "you": "Hidden ads made people buy popcorn.",
+   "found": "The man behind the 1957 study later admitted it was \"a gimmick\" with too little data to mean anything.",
+   "src": "Vicary, via Advertising Age (1962)"
+  }
+ ],
+ "caption": "How many did you believe? Comment your score 👇 #psychology #psychologyfacts #experiments"
+}

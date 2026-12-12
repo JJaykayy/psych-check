@@ -1,0 +1,31 @@
+{
+ "num": 24,
+ "title": "New Year check",
+ "task": "How many are true for you?",
+ "send": "the friend with the longest resolutions list",
+ "next": "Psych Check #25",
+ "sources": "Norcross, Mrykalo & Blagys, J Clinical Psychology (2002) · Oscarsson et al., PLOS ONE (2020) · Gollwitzer & Sheeran, Adv Exp Social Psych (2006) · Milkman, Minson & Volpp, Management Science (2014)",
+ "items": [
+  {
+   "you": "You make New Year's resolutions.",
+   "found": "At 6 months, 46% of resolvers were still on track vs 4% of people who just wanted to change.",
+   "src": "Norcross et al., J Clin Psych (2002)"
+  },
+  {
+   "you": "Your goals start with \"stop\" or \"quit\".",
+   "found": "1,066 people: \"start doing\" goals beat \"stop doing\" goals after a year (59% vs 47% successful).",
+   "src": "Oscarsson et al., PLOS ONE (2020)"
+  },
+  {
+   "you": "Your plan is just \"go to the gym more\".",
+   "found": "94 studies: \"if-then\" plans (when X happens, I'll do Y) clearly boosted reaching goals.",
+   "src": "Gollwitzer & Sheeran, AESP (2006)"
+  },
+  {
+   "you": "You need a treat to make the gym bearable.",
+   "found": "People who could only hear their audiobook at the gym went 51% more at first than controls.",
+   "src": "Milkman et al., Mgmt Science (2014)"
+  }
+ ],
+ "caption": "How many are true for you? Comment your score 👇 #psychology #psychologyfacts #newyear"
+}

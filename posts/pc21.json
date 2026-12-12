@@ -1,0 +1,31 @@
+{
+ "num": 21,
+ "title": "Study check",
+ "task": "How many do you do?",
+ "send": "the friend who's always cramming",
+ "next": "Psych Check #22, social media",
+ "sources": "Roediger & Karpicke, Psych Science (2006) · Dunlosky et al., PSPI (2013) · Cepeda et al., Psych Bulletin (2006) · Perham & Currie, Applied Cognitive Psychology (2014)",
+ "items": [
+  {
+   "you": "You reread your notes to study.",
+   "found": "A week later, students who tested themselves remembered 61% of a text. Those who reread remembered 40%.",
+   "src": "Roediger & Karpicke, Psych Science (2006)"
+  },
+  {
+   "you": "You highlight half the page.",
+   "found": "A review of 10 popular study methods rated highlighting and rereading \"low utility\".",
+   "src": "Dunlosky et al., PSPI (2013)"
+  },
+  {
+   "you": "You cram the night before.",
+   "found": "317 experiments: spreading study sessions out beat cramming them together for remembering later.",
+   "src": "Cepeda et al., Psych Bulletin (2006)"
+  },
+  {
+   "you": "You study to songs with lyrics.",
+   "found": "Reading scores were lowest with lyrical music, liked or not. Quiet and instrumental music scored best.",
+   "src": "Perham & Currie, Appl Cogn Psych (2014)"
+  }
+ ],
+ "caption": "How many do you do? Comment your score 👇 #psychology #psychologyfacts #studytips"
+}

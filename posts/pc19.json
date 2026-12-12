@@ -1,0 +1,31 @@
+{
+ "num": 19,
+ "title": "Body language check",
+ "task": "How many did you believe?",
+ "send": "the friend who thinks they can read anyone",
+ "next": "Psych Check #20, memory",
+ "sources": "Mehrabian (1967) + his own clarification · Bond & DePaulo, PSPR (2006) · Wiseman et al., PLOS ONE (2012) · Ranehill et al., Psych Science (2015)",
+ "items": [
+  {
+   "you": "93% of talking is body language.",
+   "found": "It came from two small 1967 studies of feelings, using single words. Mehrabian says it's misquoted.",
+   "src": "Mehrabian (1967)"
+  },
+  {
+   "you": "You can tell when someone's lying.",
+   "found": "206 studies, 24,483 people: we spot lies right 54% of the time. A coin flip gets 50%.",
+   "src": "Bond & DePaulo, PSPR (2006)"
+  },
+  {
+   "you": "Liars look up and to the right.",
+   "found": "Researchers filmed people lying and telling the truth. Their eye movements didn't match the \"tell\".",
+   "src": "Wiseman et al., PLOS ONE (2012)"
+  },
+  {
+   "you": "A power pose changes your hormones.",
+   "found": "A 200-person repeat study found no change in testosterone or cortisol. People just felt more powerful.",
+   "src": "Ranehill et al., Psych Science (2015)"
+  }
+ ],
+ "caption": "How many did you believe? Comment your score 👇 #psychology #psychologyfacts #bodylanguage"
+}

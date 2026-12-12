@@ -1,0 +1,31 @@
+{
+ "num": 15,
+ "title": "Brain myths check",
+ "task": "How many did you believe?",
+ "send": "the friend who says they're \"right-brained\"",
+ "next": "Psych Check #16, love check",
+ "sources": "Nielsen et al., PLOS ONE (2013) · Rauscher, Shaw & Ky, Nature (1993); Pietschnig, Voracek & Formann, Intelligence (2010) · Pashler, McDaniel, Rohrer & Bjork, PSPI (2008) · Maybin, BBC More or Less (2017)",
+ "items": [
+  {
+   "you": "You're either left-brained or right-brained.",
+   "found": "Brain scans of 1,011 people: nobody used one side of their brain more overall.",
+   "src": "Nielsen et al., PLOS ONE (2013)"
+  },
+  {
+   "you": "Mozart makes you smarter.",
+   "found": "The 1993 boost lasted 10–15 minutes. A review of 40 studies and 3,000 people found almost nothing.",
+   "src": "Pietschnig et al., Intelligence (2010)"
+  },
+  {
+   "you": "You learn best in your \"learning style\".",
+   "found": "A major review found virtually no evidence that matching lessons to your style helps you learn.",
+   "src": "Pashler et al., PSPI (2008)"
+  },
+  {
+   "you": "Your attention span is shorter than a goldfish's.",
+   "found": "The \"8 seconds\" stat came from a stats website. No study behind it was ever found.",
+   "src": "BBC More or Less (2017)"
+  }
+ ],
+ "caption": "How many did you believe? Comment your score 👇 #psychology #psychologyfacts #brain"
+}

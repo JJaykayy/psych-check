@@ -1,0 +1,31 @@
+{
+ "num": 20,
+ "title": "Your memory can be edited",
+ "task": "How many are true for you?",
+ "send": "the friend who swears it happened their way",
+ "next": "Psych Check #21, study check",
+ "sources": "Loftus & Palmer, J Verbal Learning & Verbal Behavior (1974) · Simons & Levin, Psychonomic Bulletin & Review (1998) · Simons & Chabris, PLOS ONE (2011) · Scoboria et al., Memory (2017)",
+ "items": [
+  {
+   "you": "You trust your memory of what happened.",
+   "found": "Asked how fast cars \"smashed\", 32% later remembered broken glass. With \"hit\", 14%. There was no glass.",
+   "src": "Loftus & Palmer, JVLVB (1974)"
+  },
+  {
+   "you": "You'd notice if someone swapped mid-conversation.",
+   "found": "A stranger asking directions was swapped behind a passing door. About half of people didn't notice.",
+   "src": "Simons & Levin, Psychon Bull Rev (1998)"
+  },
+  {
+   "you": "You think memory works like a video camera.",
+   "found": "63% of Americans in a national survey agreed. Memory experts overwhelmingly say it doesn't.",
+   "src": "Simons & Chabris, PLOS ONE (2011)"
+  },
+  {
+   "you": "You'd know if a childhood memory was fake.",
+   "found": "Across 8 studies of 423 people, about 30% came to \"remember\" childhood events that never happened.",
+   "src": "Scoboria et al., Memory (2017)"
+  }
+ ],
+ "caption": "How many are true for you? Comment your score 👇 #psychology #psychologyfacts #memory"
+}

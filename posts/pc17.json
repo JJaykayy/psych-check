@@ -1,0 +1,31 @@
+{
+ "num": 17,
+ "title": "Christmas check",
+ "task": "How many are true for you?",
+ "send": "your family group chat",
+ "next": "Psych Check #18, personality myths",
+ "sources": "Hoover & Milich, J Abnormal Child Psychology (1994); Wolraich et al., JAMA (1995) · Adams, Flynn & Norton, Psych Science (2012) · Kumar & Epley, Psych Science (2018) · Kasser & Sheldon, J Happiness Studies (2002)",
+ "items": [
+  {
+   "you": "You think sugar makes kids go wild.",
+   "found": "Mothers told their son had sugar rated him more hyperactive. He'd only had a placebo.",
+   "src": "Hoover & Milich, JACP (1994)"
+  },
+  {
+   "you": "You'd feel awful regifting a present.",
+   "found": "Across 5 studies, givers were far less offended by regifting than regifters expected.",
+   "src": "Adams et al., Psych Science (2012)"
+  },
+  {
+   "you": "Thank-you messages feel awkward to send.",
+   "found": "Letter writers underestimated how happy their thanks made people, and overestimated the awkwardness.",
+   "src": "Kumar & Epley, Psych Science (2018)"
+  },
+  {
+   "you": "Christmas is all about the presents.",
+   "found": "117 people: family-focused Christmases were happier. Spending and receiving gifts went with lower wellbeing.",
+   "src": "Kasser & Sheldon, J Happiness Stud (2002)"
+  }
+ ],
+ "caption": "How many are true for you? Comment your score 👇 #psychology #psychologyfacts #christmas"
+}

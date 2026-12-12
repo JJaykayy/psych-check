@@ -1,0 +1,31 @@
+{
+ "num": 22,
+ "title": "Social media check",
+ "task": "How many are true for you?",
+ "send": "the friend who's always on their phone",
+ "next": "Psych Check #23, famous experiments",
+ "sources": "Hunt, Marx, Lipson & Young, JSCP (2018) · Allcott, Braghieri, Eichmeyer & Gentzkow, AER (2020) · Kushlev, Proulx & Dunn, CHI (2016) · Vogel et al., Psychology of Popular Media Culture (2014)",
+ "items": [
+  {
+   "you": "You're on social media over an hour a day.",
+   "found": "143 students cut Facebook, Instagram and Snapchat to 10 minutes each a day. After 3 weeks, they felt less lonely.",
+   "src": "Hunt et al., JSCP (2018)"
+  },
+  {
+   "you": "You've thought about quitting Facebook.",
+   "found": "Of 2,743 users, those randomly picked to deactivate for 4 weeks reported higher wellbeing.",
+   "src": "Allcott et al., AER (2020)"
+  },
+  {
+   "you": "Your notifications are always on.",
+   "found": "221 students: with alerts on, they reported more inattention and hyperactivity than with phones on silent.",
+   "src": "Kushlev, Proulx & Dunn, CHI (2016)"
+  },
+  {
+   "you": "You compare yourself to people's posts.",
+   "found": "People who viewed profiles of seemingly better-off others felt worse about themselves straight after.",
+   "src": "Vogel et al., Psych Pop Media Culture (2014)"
+  }
+ ],
+ "caption": "How many are true for you? Comment your score 👇 #psychology #psychologyfacts #socialmedia"
+}

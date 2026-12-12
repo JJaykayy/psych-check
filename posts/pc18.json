@@ -1,0 +1,31 @@
+{
+ "num": 18,
+ "title": "Personality myths check",
+ "task": "How many did you believe?",
+ "send": "the friend obsessed with their type",
+ "next": "Psych Check #19, body language",
+ "sources": "Bess & Harvey (2002); Stein & Swan (2019) · Petticrew, Lee & McKee, AJPH (2012) · Rohrer, Egloff & Schmukle, PNAS (2015) · Horwitz et al., Nature Human Behaviour (2023)",
+ "items": [
+  {
+   "you": "You know your 16-type personality.",
+   "found": "Myers-Briggs scores don't split into types. Most people land in the middle of each scale.",
+   "src": "Bess & Harvey (2002)"
+  },
+  {
+   "you": "You're a Type A person.",
+   "found": "The tobacco industry was a major funder of Type A research. Later studies mostly failed to back it up.",
+   "src": "Petticrew, Lee & McKee, AJPH (2012)"
+  },
+  {
+   "you": "Your birth order shaped your personality.",
+   "found": "20,000+ adults in 3 countries: birth order had no effect on extraversion, agreeableness or other core traits.",
+   "src": "Rohrer, Egloff & Schmukle, PNAS (2015)"
+  },
+  {
+   "you": "You believe opposites attract.",
+   "found": "Nearly 80,000 couples, 133 traits: partners were alike on most. Opposites showed up for only about 3%.",
+   "src": "Horwitz et al., Nat Hum Behaviour (2023)"
+  }
+ ],
+ "caption": "How many did you believe? Comment your score 👇 #psychology #psychologyfacts #personality"
+}

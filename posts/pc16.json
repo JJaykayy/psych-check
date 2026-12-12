@@ -1,0 +1,31 @@
+{
+ "num": 16,
+ "title": "Love check",
+ "task": "How many are true for you?",
+ "send": "your partner",
+ "next": "Psych Check #17, Christmas check",
+ "sources": "Aron et al., PSPB (1997) · Murray, Holmes & Griffin, JPSP (1996) · Tea-makorn & Kosinski, Scientific Reports (2020) · Algoe, Gable & Maisel, Personal Relationships (2010)",
+ "items": [
+  {
+   "you": "You fell for someone over one deep talk.",
+   "found": "Strangers who swapped 36 deep questions for 45 minutes felt closer than pairs making small talk.",
+   "src": "Aron et al., PSPB (1997)"
+  },
+  {
+   "you": "You think your partner is better than they are.",
+   "found": "Couples who idealised each other more grew happier and argued less over the following year.",
+   "src": "Murray, Holmes & Griffin, JPSP (1996)"
+  },
+  {
+   "you": "You think couples start to look alike.",
+   "found": "517 couples, photos 20 to 69 years apart: faces were similar from the start but never grew more alike.",
+   "src": "Tea-makorn & Kosinski, Sci Reports (2020)"
+  },
+  {
+   "you": "You notice the small things your partner does.",
+   "found": "65 couples tracked daily: feeling grateful to a partner predicted a better relationship the next day.",
+   "src": "Algoe et al., Personal Relationships (2010)"
+  }
+ ],
+ "caption": "How many are true for you? Comment your score 👇 #psychology #psychologyfacts #relationships"
+}
